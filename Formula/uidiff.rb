@@ -1,27 +1,27 @@
 class Uidiff < Formula
   desc "Align moved screenshot content and box visual changes"
   homepage "https://github.com/pamin-labs/uidiff"
-  version "0.0.5"
+  version "0.0.6"
   license "MIT"
 
   on_macos do
     on_intel do
-      url "https://uidiff.paminlabs.com/download/v0.0.5/uidiff-0.0.5-macos-x64.tar.gz"
-      sha256 "875a506f6e945d7b577f4e04cef05ce9fe3fe25d736da8afebc621fe3c37197e"
+      url "https://uidiff.paminlabs.com/download/v0.0.6/uidiff-0.0.6-macos-x64.tar.gz"
+      sha256 "d7716a0efa795bc9e91635cc534bcdee96631421e7fb2118ccc616f252fd9387"
     end
     on_arm do
-      url "https://uidiff.paminlabs.com/download/v0.0.5/uidiff-0.0.5-macos-arm64.tar.gz"
-      sha256 "85084c2000ba568d325e6843417bc3cfffc81c0468ffc430893fb00aec326c3e"
+      url "https://uidiff.paminlabs.com/download/v0.0.6/uidiff-0.0.6-macos-arm64.tar.gz"
+      sha256 "53f67aa4b773517ec7e3672fc7b4b8b17eafb45f04244f78e649f864318e7505"
     end
   end
   on_linux do
     on_intel do
-      url "https://uidiff.paminlabs.com/download/v0.0.5/uidiff-0.0.5-linux-x64.tar.gz"
-      sha256 "6442ff2de46624e9d631940c4a1babbcb1ed0366870caed8ff73dc14a6f89081"
+      url "https://uidiff.paminlabs.com/download/v0.0.6/uidiff-0.0.6-linux-x64.tar.gz"
+      sha256 "c3ce3e4a32481fa7c3f9279a33f76b072dafa62ce49a7290a2e6ffb67b8e944e"
     end
     on_arm do
-      url "https://uidiff.paminlabs.com/download/v0.0.5/uidiff-0.0.5-linux-arm64.tar.gz"
-      sha256 "4b3a889d609c18b68c9f647f790e720b78ee5300ce853a9c7e81c45e5843002a"
+      url "https://uidiff.paminlabs.com/download/v0.0.6/uidiff-0.0.6-linux-arm64.tar.gz"
+      sha256 "1f8c7b2b3cacd19017b92efa91609846fd3abea6c5bce2194e55cb0060d8a49f"
     end
   end
 
